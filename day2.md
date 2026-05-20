@@ -17,3 +17,11 @@
 * 一旦停止学习，思想便会停滞不前。很多人误以为学校是唯一获取知识的地方，这其实是误区。相反，学习是从生到死、永不停歇的过程。
 
 * 当今世界日新月异，哪怕几天停止学习，就会被时代甩在身后。疏于学习，必然导致思想僵化，甚至固步自封。想要永葆心智年轻，就必须把学习当作一生的事业。
+
+## 笔记
+* as sth is to sth, so is sth to sth：正如什么之于什么一样，xx对于xx也是如此。
+* intake: 输入，摄入
+* grow with the intake of food
+* likewise: 同样的，in the same way
+* mental power: 精神力量
+* intellectual [ˌɪntəˈlektʃuəl] capacity[kəˈpæsəti]: 智力

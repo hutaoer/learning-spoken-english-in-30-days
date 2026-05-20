@@ -1,4 +1,4 @@
-# Success of Life
+# Success in Life
 
 ## 文稿
 * Success means different things for different people. Some may equate it with fame, some with wealth and still some with accomplishments. For me, it means fulfilling one's dreams. Whatever your dreams are, you have a goal there and then focus all your attention on it.
@@ -32,4 +32,24 @@
 * focus all your attention on it: 全力以赴
 * spare no effort to do:不遗余力，spare no effort in doing
 * in the process of doing: 在做什么的过程中
-* curse: 咒骂
+* curse: 咒骂 
+* sweat: 出汗，no sweat: 小事一桩
+* harvest: 收获
+* go through: 经历，undergo
+* we have been thick and thin: 同甘共苦
+* ordeal: 磨难；hardship：困苦。
+* bitter: 痛苦的
+* proverb: 谚语，
+* practicable: 可行的
+* The sweetest fruit is one that has undergone the bitterest ordeal：不经历风雨，怎能见彩虹。先苦后甜。 
+* Love me, love my dog
+* Kill two birds with one stone
+* persevering: 持之以恒的
+* diligent: 勤奋的
+* take sth in one's stride: 淡然处之
+* make stride in sth : 巨大进步
+* stride: n.大步走
+* surmount: 克服；insurmountable: 不能克服的；there is nothing insurmountable
+* tunnel: n.隧道
+* be sure to do: 一定会
+* I can make it: 我可以做到
