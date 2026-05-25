@@ -1,31 +1,25 @@
 # Caring for the Five Senses
 
 ## 文稿
-* We have five senses: sight, hearing, smell, taste and touch. They are very important. They help us know the world around us.
+* Everyone has five senses. The five senses are sight, hearing, smell,taste and touch. We use different body parts for different senses. We need to take care of the parts of our bodies that let us use our senses.
 
-* We should care for our eyes. We should not read in poor light. We should not watch TV or play computer games for too long. We should eat more vegetables and fruits. They are good for our eyes.
+* For example, you use your eyes for seeing. You should protect your eyes and have a doctor regularly check your eyesight. Don't sit too close to the TV or computer monitor, and don't read in the dark or in dim light. Never look directly at the sun or at very bright lights.
 
-* We should care for our ears. We should not listen to loud music. We should not put anything sharp into our ears.
+* Your ears let you hear the things around you. You should clean your ears all the time. Don't listen to loud music, and try to avoid places that are really loud. Protect your ears when you play sports.
 
-* We should care for our nose. We should keep it clean. We should not smell bad things.
+* Your nose cleans the air you breathe and lets you smell things. Avoid things that have very strong smells.
 
-* We should care for our tongue. We should eat healthy food. We should not eat too much spicy food.
-
-* We should care for our skin. We should keep it clean. We should wear sunscreen when we go out.
-
-* Our five senses are precious. We should take good care of them.
+* Your tongue helps you taste things you eat and drink. Your skin protects your body from germs and gives you sense of touch. Always wash your hands after blowing your nose, playing outside, or using the restroom. Protect your skin from sunburns. Use sunscreen to protect your skin from the sun.
 
 ## 翻译
-* 我们有五种感官：视觉、听觉、嗅觉、味觉和触觉。它们至关重要，帮我们感知周遭世界。
+* 每个人都有 5 种感觉官能,分别是视觉,听觉、嗅觉、味觉和触觉。不同的感觉官能对应不同的身体部位,所以我们要好好照顾这些身体器官。
 
-* 要爱护眼睛：不在昏暗光线下看书，不长时间看电视、玩电脑，多吃蔬果保护视力。
+* 例如,看东西要用到眼,每个人都应该保护自己的眼睛并定期去医院检查视力。不要离电视或电脑屏幕太近,不要在黑暗中或昏暗的灯光下看书,也绝对不要直视太阳或其他强光。
 
-* 要爱护耳朵：不听嘈杂刺耳的音乐，不把尖锐物品伸进耳朵。
+* 听周围的声音要用到耳朵。要时常清洁耳朵,听音乐时音量不宜过大,注意避开嘈杂的地方,而且运动时也要注意保护耳朵。
 
-* 要爱护鼻子：保持清洁，不随意闻异味有害物品。
+* 鼻子能净化我们吸入体内的空气并让我们闻出物体的气味。要避免接触具有刺激性气味的物体。
 
-* 要爱护舌头：饮食健康，少吃过辣食物。
+* 舌头能让我们品尝食物和饮料的味道。皮肤会阻挡病菌进入体内并让人拥有触觉。擤鼻子、外出玩耍以及上卫生间之后一定要洗手。为了防止皮肤晒伤,还应该涂抹防晒霜以阻隔烈日的暴晒。
 
-* 要爱护皮肤：保持洁净，出门做好防晒。
-
-* 五官弥足珍贵，我们要用心呵护。
+## 笔记

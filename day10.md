@@ -1,23 +1,23 @@
 # Resources
 
 ## 文稿
-* Resources are things that we can use. They include natural resources, human resources and man-made resources.
+* There are many kinds of resources on the Earth. Four of them are very important. They are renewable, nonrenewable, human, and capital resources.
 
-* Natural resources are things that come from nature. They include water, air, land, forests, minerals and energy. We need natural resources to live.
+* Renewable resources can be used again and again. They can be replaced within a short time. Some energy resources are renewable. The energy from the sun, tides, water, and wind is renewable. Also, trees and animals are renewable. But humans still need to take good care of them. We should not waste them at all.
 
-* Human resources are people. They include workers, teachers, doctors, scientists and engineers. Human resources are very important. They can use natural resources to make things.
+* Nonrenewable resources are limited in supply. Once we use them, they disappear forever. They can’t be replaced. Many energy resources are like this. Coal, gas, and oil are nonrenewable.
 
-* Man-made resources are things that people make. They include machines, buildings, roads and bridges. Man-made resources can help us work better.
+* Human resources are people and the skills they have. This also includes the knowledge and information that humans have.
 
-* Resources are limited. We should use them wisely. We should save resources and protect the environment.
+* People make products using renewable and nonrenewable resources. Machines are often used to produce goods. The machines and tools that are used to produce goods are called capital resources.
 
 ## 翻译
-* 资源是可供人类利用的一切物资，分为自然资源、人力资源和人造资源三类。
+* 地球上有很多种资源。其中有 4 种非常重要,即可再生资源、不可再生资源,人力资源和资本资源。
 
-* 自然资源源自大自然，包括水、空气、土地、森林、矿产、能源，是人类生存的基础。
+* 可再生资源可以重复使用。它们可以在短时间内再生。有一些资源属于可再生资源,如从太阳,潮沙,水和风中获得的能源。另外,树木和动物也属于可再生资源。但即使如此,人类也要好好珍惜它们,绝不能浪费。
 
-* 人力资源指各类人才，工人、教师、医生、科学家、工程师都属于其中，是开发利用自然资源的核心力量。
+* 不可再生资源的供应有限。它们一旦被使用,就会水远消失,不可再生。很多能源属于不可再生资源,如煤炭,天然气和石油。
 
-* 人造资源是人类创造的成果，如机器、建筑、道路、桥梁，助力社会生产高效运转。
+* 人力资源是指人和人所拥有的技术,以及人所掌握的知识和信息。人类利用可再生资源和不可再生资源生产产品,在这个过程中通常会用到机器。生产产品时所用的机器和工具就叫做资本资源。
 
-* 地球资源有限，我们必须节约利用、合理开发，守护生态环境。
+## 笔记

@@ -1,23 +1,25 @@
 # Dragon Boat Festival
 
 ## 文稿
-* The Dragon Boat Festival is a traditional Chinese festival. It is on the fifth day of the fifth lunar month.
+* The Dragon Boat Festival is one of three major Chinese holidays, along with the Spring and Moon Festivals. Of the three, it is possibly the oldest, dating back to the Warring States Period in 227 B.C. The festival commemorates Qu Yuan, a minister in the service of the Chu Emperor.
 
-* People celebrate the Dragon Boat Festival in memory of Qu Yuan. Qu Yuan was a great poet in ancient China. He loved his country. But he was wronged by the king. He jumped into the Miluo River and died.
+* Despairing over corruption at court, Qu threw himself into a river. Townspeople jumped into their boats and tried in vain to save him. Then,hoping to distract hungry fish from his body, the people scattered rice on the water.
 
-* People threw zongzi into the river to feed the fish so that they would not eat Qu Yuan's body. They also rowed dragon boats to look for him.
+* Over the years, the story of Qu’s demise transformed into the traditions of racing dragon boats and eating zongzi–a kind of rice wrapped in bamboo leaves. The races have certainly captured the imagination of people from all over the world.
 
-* Today, people still eat zongzi and row dragon boats on the Dragon Boat Festival. Zongzi is made of glutinous rice with different fillings. Dragon boat racing is a very exciting activity.
+* Every spring there are nearly 60 dragon boat races held outside of China in cities from Vancouver to Sydney. Canada alone has nearly 50 dragon boat teams and Germany has nearly 30.
 
-* The Dragon Boat Festival is a very important festival in China.
+* So what is it about the Dragon Boat Festival that appeals to foreigners? “It’s an unusual sport,” says one racer from Germany. “ It’s not like everybody’s doing it. That’s one of the reasons that there’s such great team spirit in a dragon boat team–everybody feels like we’re doing something special.” And what about the zongzi? “Ehhh, they’re not bad, I guess,” he says. “Something of an acquired taste. I just haven’t really acquired it yet.”
 
 ## 翻译
-* 端午节是中国传统节日，定于农历五月初五。
+* 端午节与春节和中秋节并列为中国三大节日。这三个节日中，它可能是最古老的一个，可以追溯到公元前 227 年的战国时代。这个节日是为了纪念楚国的大夫屈原。
 
-* 端午节是为纪念爱国诗人屈原。屈原心怀家国，却遭奸人陷害、君王误解，最终投汨罗江殉国。
+* 他因为对朝廷的贪污腐败感到绝望而投河自尽。镇上的人纷纷冲上船去救他，却没有成功。后来大家把米撒到水里，希望把饥饿的鱼群从他的躯体边引开。
 
-* 百姓为保全屈原遗体，向江中投粽子喂鱼虾，同时划龙舟寻觅英灵。
+* 多年以后，屈原逝世的故事逐渐演变成赛龙舟和吃粽子(一种包在竹叶中的米食)的传统。这些竞赛显然激起了世界各地人们的想象。
 
-* 如今端午依旧保留吃粽子、赛龙舟的习俗。粽子由糯米包裹各式馅料制成，龙舟竞渡更是热闹非凡。
+* 每年春天有将近 60 场龙舟赛在中国境外的城市举办，从温哥华到悉尼，从波兰的格但斯克到南非的开普敦。单单字加拿大就有将近 50 支龙舟队伍，德国则有近 30 个。
 
-* 端午节是中华民族极具意义的传统佳节。
+* 那么，为什么端午节赛龙舟会吸引外国人呢？“这是一项不寻常的运动。”一位来自德国的参赛者说，“这并不是所有的人都在从事的运动。这正是龙舟队的团队精神如此高昂的原因之一，每个人都觉得自己在做一件很特别的事。”那么粽子呢？“喔，我觉得它不难吃。”他说，“那是一种需要后天培养的品味。我只是还没培养出来罢了。”
+
+## 笔记

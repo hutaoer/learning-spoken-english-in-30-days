@@ -44,12 +44,12 @@
 * The sweetest fruit is one that has undergone the bitterest ordeal：不经历风雨，怎能见彩虹。先苦后甜。 
 * Love me, love my dog
 * Kill two birds with one stone
-* persevering: 持之以恒的
+* persevering[ˌpɜːsəˈvɪərɪŋ]: 持之以恒的
 * diligent: 勤奋的
-* take sth in one's stride: 淡然处之
+* take sth in one's stride: 淡然处之，从容应对。
 * make stride in sth : 巨大进步
 * stride: n.大步走
-* surmount: 克服；insurmountable: 不能克服的；there is nothing insurmountable
+* surmount[səˈmaʊnt]: 克服；insurmountable[ˌɪnsəˈmaʊntəb(ə)l]: 不能克服的；there is nothing insurmountable
 * tunnel: n.隧道
 * be sure to do: 一定会
 * I can make it: 我可以做到

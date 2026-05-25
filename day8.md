@@ -1,27 +1,21 @@
 # The Government of the US
 
 ## 文稿
-* The United States is a federal republic. The government is divided into three branches: the legislative branch, the executive branch and the judicial branch.
+* These days, the American President is one of the most powerful men in the world. He can make war, or peace. He can touch the lives of millions in many different countries, but the President cannot do just what he wants. The Congress must agree first.
 
-* The legislative branch is the Congress. It is made up of the Senate and the House of Representatives. The Congress makes laws.
+* In some ways, the United States is like fifty small countries and not one large one. Every state has its own governor, its own police, and its own laws. For example, in some states you can buy an alcoholic drink when you are 18. In others, you must wait until you are 21.
 
-* The executive branch is the President. The President is the head of the government. He enforces laws.
+* The government of the whole country (the 'federal' government) works from Washington, the capital city. This is where Congress is based. Congress has two parts, the Senate, and the House of Representatives.
 
-* The judicial branch is the Supreme Court. It interprets laws.
+* There are 100 members of the Senate (called Senators), two from each state. The President cannot act without the Senate's agreement. The House of Representatives has 435 members. Like the senators, they can make new laws.
 
-* The three branches check and balance each other. This is to prevent any one branch from becoming too powerful.
-
-* The government of the US is based on the Constitution. The Constitution was written in 1787. It is the oldest written constitution in the world.
+* Americans choose a new President every four years. The election is a great occasion. It is serious business, of course, but the Americans make sure that it is fun too.
 
 ## 翻译
-* 美国是联邦共和制国家，政府分为三大分支：立法机构、行政机构、司法机构。
+* 时至今日，美国总统是世界上最有权势的人物之一。他能发动战争，也可带来和平；他能触及诸多国家的几百万条性命，不过他也不可随心所欲。总统要做的事要事先得到国会的批准。
 
-* 立法机构为国会，由参议院和众议院组成，负责制定法律。
+* 在某些方面，美国像是五十个小国而不是一个统一的大国。各州均有自己的州长、自己的警察和法律。比如，在有些州，年满十八岁可以买酒精饮料，但在其他州，要等到二十一岁才行。 整个国家的政府（联邦政府）办公地点在首都华盛顿，国会也在此。国会由两部分组成：参议院和众议院。参议院有一百名成员（称为参议员），每州两名。未经参议院同意总统不能采取任何行动。众议院有四百三十五名众议员。和参议员一样，他们可制定新法。
 
-* 行政机构以总统为首，总统是政府最高领导人，负责执行法律。
+* 美国总统每四年选举一次。总统选举是个重要事件。它当然是很严肃的，不过美国人也会让其充满乐趣。
 
-* 司法机构为最高法院，负责司法解释。
-
-* 三大机构相互制衡，防止任何一方权力过度集中。
-
-* 美国政治体制以 1787 年宪法为基石，这也是世界上现存最早的成文宪法。
+## 笔记

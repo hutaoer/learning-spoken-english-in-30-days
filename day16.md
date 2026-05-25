@@ -1,27 +1,35 @@
 # The Dangers of Plastic Bags
 
 ## 文稿
-* Plastic bags are very common in our daily lives. They are cheap and convenient. But they are also very harmful to the environment.
+* Most of us have seen the heart wrenching images of birds being terminally entangled by plastic bags, and of the deaths of animals due to plastic bag ingestion.
 
-* Plastic bags are made of plastic. Plastic is not biodegradable. It can take hundreds of years to break down.
+* According to the latest report, nearly 200 different species of sea life including whales, dolphins, seals, and turtles die because of plastic bags.
 
-* Plastic bags can pollute the land. They can be blown everywhere. They can make our streets and parks dirty.
+* Bags end up in landfills, oceans, seas, and lakes.
 
-* Plastic bags can pollute the water. They can be thrown into rivers, lakes and oceans. They can hurt fish and other sea animals.
+* Unlike items that naturally biodegrade, plastic bags photodegrade,meaning that over time the plastic breaks down into smaller, more toxic substances. These contaminants poison our soil and water and then enter our food chain.
 
-* Plastic bags can also waste energy and resources. They are made of oil. Oil is a non-renewable resource.
+* If we trade our plastic bags for reusable cloth bags, we can help thisplastic bag crisis.
 
-* We should reduce the use of plastic bags. We can use cloth bags or paper bags instead. We should protect our environment.
+*  Because plastic bags are made from oil, reducing them woulddecrease foreign oil dependency.
+
+*  We’d start preserving the thousands of marine animals and more than 1 million of birds who die from plastic bags each year.
+
+* It’s a small investment to give ourselves and our children a better future.
 
 ## 翻译
-* 塑料袋在生活中随处可见，廉价又方便，却对环境危害极大。
+* 绝大多数人都见过这种心碎的画面，小鸟被塑料袋缠住勒住，以及动物因误食塑料袋而致死。
 
-* 塑料袋难以生物降解，需要数百年才能自然分解。
+* 最新报告指出，将近 200 种不同海洋生物都死于塑料袋，其中包括鲸、海豚、海豹、还有海龟等。
 
-* 塑料袋污染土地，随风飘散，弄脏街道、公园等公共环境。
+* 塑料袋一般都在陆地、海里和湖里填埋。
 
-* 塑料袋污染水源，丢弃在江河湖海，会伤害鱼类和海洋生物。
+* 不同于其他的生物降解材料，塑料袋为光降解材料，意味着塑料袋会随着时间变成更小更加有毒性的无知。这些塑料污染物让毒害了我们的土壤和水，然后进入到食物链中。
 
-* 生产塑料袋消耗石油等不可再生资源，浪费能源。
+* 如果我们把塑料袋换成可以循环使用的布袋子，我们可以帮助缓解塑料袋危机。
 
-* 我们要减少使用塑料袋，改用布袋、纸袋，共同保护环境。
+*  因为塑料袋制作材料为原油，减少使用塑料袋，可以减少对进口原油的依赖性。
+
+*  我们可以保护千万种海洋动物和一百万种鸟类，每年他们都因塑料袋致死。这是个小投资，但是会给我们自己，我们的孩子更好的未来。
+
+## 笔记

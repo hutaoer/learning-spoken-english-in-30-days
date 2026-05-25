@@ -1,17 +1,14 @@
-# AI
+# United Nations 
 
 ## 文稿
-* Artificial Intelligence (AI) is the intelligence of machines. It is a branch of computer science. AI can make machines think, learn and act like humans.
-
-* AI has many applications. It can be used in computers, phones, robots, cars, medicine, education and so on.
-
-* AI can help us do many things. It can help us search for information. It can help us translate languages. It can help us drive cars. It can help us diagnose diseases. It can help us learn new things.
-
-* AI is developing very fast. In the future, AI will be more intelligent. It will change our lives in many ways.
-
-* But AI also has some risks. Some people worry that AI will take over jobs. Some people worry that AI will become too powerful and threaten humans.
-
-* We should develop AI carefully. We should make sure that AI is used for good.
+United Nations Day marks the birthday of our founding Charter – the landmark document that embodies the hopes, dreams and aspirations of “we the peoples”
+Every day, the women and men of the United Nations work to give practical meaning to that charter.
+Despite the odds and the obstacles, we never give up.
+Extreme poverty is being reduced but we see inequality growing.
+Yet we don't give up because we know by reducing inequality we increase hope and opportunity and peace around the world.
+Climate change is moving faster than we are, but we don't give up because we know that climate action is the only path.
+Human rights are being violated in so many places. But we don't give up because we know respect for human rights and human dignity is a basic condition for peace.
+Conflicts are multiplying – people are surffering. But we don't give up because we know every man, woman and child deserves a life of peace. On United Nations Day, let us reaffirm our commitment.
 
 ## 翻译
 * 人工智能简称 AI，是机器具备的类人智能，属于计算机科学分支，能让机器像人一样思考、学习和行动。

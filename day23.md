@@ -1,27 +1,19 @@
 # Small Businesses
 
 ## 文稿
-* Small businesses are very important to the economy. They create jobs, provide goods and services, and contribute to the community.
+* Today,I'd like to turn our attention to an area of management often overlooked in traditional management courses: small-business management.
 
-* Small businesses are usually owned by one person or a family. They are smaller than big companies. They have fewer employees and less money.
+* Small businesses have gone from being traditional small-town stores selling food or clothing to sophisticated ,high-tech enterprises.
 
-* Small businesses can be found everywhere. They can be restaurants, shops, cafes, bakeries, bookstores and so on.
+* And inaddition to the important products they produce,they create jobs for lots of people because there are so many of them.
 
-* Small businesses have many advantages. They are flexible. They can change their products or services quickly. They can provide personal service. They can build good relationships with customers.
+* Writing a business plan that everyone in the organization understands and follows will help to provide the necessary focus and direction.
 
-* But small businesses also have disadvantages. They have less money. They may have difficulty competing with big companies. They may have to work longer hours.
+* It's important to state clearly what the purpose of the business is. Now,if for some reason a business plan doesn't work,try hard to discover why not,rewrite it,and immediately focus on the new plan.
 
-* Small businesses are the backbone of the economy. We should support them.
+* Aword of caution,however,never give up a bad plan without replacing it. A business has to have a plan because it can't afford to waste its limited resources. And,as you know,waste leads to unnecessarily high productioncosts.
+
+* Production costs are at the heart of the company's ability to make a high-quality product and sell it at an affordable price.
 
 ## 翻译
-* 小微企业对经济发展意义重大，创造就业岗位、供给商品服务、助力社区发展。
 
-* 小微企业多为个人或家族经营，规模比大企业小，员工少、资金有限。
-
-* 街边随处可见小餐馆、便利店、咖啡馆、面包店、书店等小微企业。
-
-* 小微企业优势明显：经营灵活，能快速调整产品和服务，主打个性化贴心服务，容易和顾客建立良好关系。
-
-* 同时也存在短板：资金实力弱，难以和大企业竞争，经营者往往工作时长更长。
-
-* 小微企业是经济的基石，我们应当多多支持本土小店。

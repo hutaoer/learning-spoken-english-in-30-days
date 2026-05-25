@@ -1,27 +1,19 @@
 # Happy Vacation
 
 ## 文稿
-* Vacation is a time for relaxation and fun. It is a time to forget about work and study.
+* Many of us invest valuable time,energy and money in planning our vacations.Vacations help us perform better at work,improve our sleep quality and cushion us against depression.
 
-* There are many ways to spend a happy vacation. You can travel to a new place. You can visit beautiful scenery, historical sites and famous museums. You can try different food and meet new people.
+* Yet,despite these benefits,many of us return home with a feeling that our last vacation was OK -but not great. In order to change this, some mistakes should be avoided.
 
-* You can also stay at home. You can read books, watch movies, listen to music or play games. You can spend time with your family and friends.
+* A classic one for vacation planners is attempting to maximize value formoney by planning trips that have too many components. Hopping from one place to the next hardly gives an opportunity to experience what psychologists call mindfulness -time to take in our new surroundings, time to be present and absorb our travel experiences.
 
-* You can go to the beach. You can swim, sunbathe and build sandcastles.
+* Another mistake is that we worry too much about strategic issues such as how to find a good flight deal,or which destinations to add or subtract from our journey.These issues may seem important, but our psychological state of mind is far more important.
 
-* You can go to the mountains. You can hike, climb and enjoy the fresh air.
+* Actually,vacation happiness is based on the following top rules. First,choose your travel companions wisely, because nothing contributes more significantly to a trip than the right companions.
 
-* A happy vacation can make you feel relaxed and refreshed. It can give you energy for work and study.
+* Second,don't spend your vacation time in a place where every thing is too expensive so as to maintain a positive mood.
+
+* Third,shop wisely ,for meaningful experiences provide more long-term happiness than physical possessions.
 
 ## 翻译
-* 假期是放松休闲的时光，可以暂时放下工作和学业压力。
 
-* 度假方式多种多样：可以外出旅行，游览自然风光、名胜古迹、知名博物馆，品尝特色美食、结识新朋友。
-
-* 也可以居家休闲，看书、看电影、听音乐、玩游戏，陪伴家人朋友。
-
-* 可以去海边度假，游泳、日光浴、堆沙堡，享受海边时光。
-
-* 也可以去山里徒步登山，呼吸新鲜空气，亲近自然。
-
-* 愉快的假期能让人身心放松、满血复活，为后续工作学习积蓄精力。

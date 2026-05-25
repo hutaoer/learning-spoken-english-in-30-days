@@ -1,23 +1,21 @@
 # Sleep
 
 ## 文稿
-* Sleep is very important for our health. We need to sleep every day. How much sleep do we need?
+* Scientists suggest that today, most adults get up to two hours' less sleep than they need. As a result, those lacking in sleep are forgetful, tired, less productive and grumpy. Sleep is the time when our bodies and minds are rested and restored.
 
-* Different people need different amounts of sleep. Adults usually need seven to eight hours of sleep every night. Children need more sleep. They need nine to ten hours of sleep every night.
+* There are two types of sleep: Rapid Eye Movement and Non-REM. We need both types to be healthy. Rapid Eye Movement sleep is when we dream. Our brains are active, and our eyes have fast short movements, as if watching something. This type of sleep helps restore our mind.
 
-* Sleep helps our bodies rest. When we sleep, our bodies repair themselves. Sleep also helps our brains rest. When we sleep, our brains store information.
+* Non-REM sleep is when our brain and body slow down. Our heart rate slows and our breathing is regular. This type of sleep helps restore our body. We have twice as much Non-REM sleep as Rapid Eye Movement sleep each night. To get better sleep, have a regular time for sleeping and a routine before you go to bed.
 
-* If we don't get enough sleep, we will be tired. We will not be able to work or study well. We may also get sick easily.
-
-* So, we should go to bed early and get up early. We should get enough sleep every night.
+* This will give your body the signal that it is time to sleep. Make sure the bed and bedroom are quiet and comfortable. If your bed is too hard or too soft, if you are too cold or too hot, you will not sleep well. For two hours before going to bed do not drink coffee or alcohol, or do not smoke or exercise. All these activities stimulate your body and make sleep difficult.
 
 ## 翻译
-* 睡眠对健康至关重要，人人每天都需要充足睡眠。那我们到底需要睡多久？
+* 科学家指出当今大多数成年人的睡眠时间要比正常需要的时间少两个小时。结果是，睡眠不足的这些人健忘、疲惫、工作效率低下、性情乖戾。 睡眠是我们身体和心智休息和恢复的时间。
 
-* 不同人群睡眠需求不同：成年人每晚需 7-8 小时，青少年儿童需要更多，每晚 9-10 小时为宜。
+* 睡眠有两种形式：快速眼动睡眠和非快速眼动睡眠。这两种睡眠我们都需要，以维护我们的健康。快速眼动睡眠时，我们在做梦。我们的大脑很活跃，眼睛在快速运动好像在看什么东西。这种形式的睡眠帮助我们恢复心智。
 
-* 睡眠是身体的修复时间，夜间入睡时身体会自我修复，大脑也会整理储存日间信息。
+* 非快速眼动睡眠时，我们的大脑和身体活动减少，心跳变慢，呼吸均匀。这种形式的睡眠帮助我们恢复体力。每天晚上，我们的非快速眼动睡眠时间是快速眼动睡眠时间的两倍。 要想睡得更好，睡觉的时间要有规律，睡觉前要有特定的程序。
 
-* 长期睡眠不足会精神疲惫、工作学习效率下降，还会降低免疫力、容易生病。
+* 这样会给身体一个要睡觉了的信号。要确保床和卧室安静舒适。如果床太硬了或者太软了，身体太热了或者太冷了，都睡不好。睡觉前两个小时内不要喝咖啡或酒精饮料，不要抽烟或者锻炼身体。这些活动会使你的身体兴奋起来，使入睡变得困难。
 
-* 养成早睡早起的习惯，保证每晚充足睡眠，才是健康之本。
+## 笔记

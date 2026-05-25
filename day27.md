@@ -1,27 +1,12 @@
 # The Benefits of E-commerce
 
 ## 文稿
-* E-commerce means buying and selling products or services over the Internet. It has become very popular in recent years.
-
-* E-commerce has many benefits. First, it is convenient. You can shop at home at any time. You don't need to go to the store. You can shop 24 hours a day, 7 days a week.
-
-* Second, it is fast. You can find what you want quickly. You can compare prices easily. You can pay online. The products will be delivered to your home.
-
-* Third, it is cheap. Online stores don't need to pay rent. So their prices are usually lower than traditional stores.
-
-* Fourth, it has a wide selection. You can buy products from all over the world.
-
-* E-commerce is changing the way we shop. It is very useful.
+There is a reason why E-commerce has demonstrated such explosive growth in the past couple of years.
+Indeed, with the internet becoming an essential requirement of everyday life, businesses are learning to take advantage of the numerous benefits of E-commerce, the most notable of which include:
+Global market. A physical store will always be limited by a geographical area it can serve. An online store has the whole world as its market. Going from a local customer base to a global market at no additional cost is really one of the greatest advantages of trading online.
+Around-the-clock availability. Another great benefit of running an online business is that it is always open. For a merchant, it's a dramatic increase in sales opportunities; for a customer, it's a convenient and immediately available option.
+Reduced costs. E-commerce businesses benefit from significantly lower running costs. As there's no need to hire sales staff or maintain a physical storefront, the merchants are able to save on operational costs and they can offer better deals and discounts to their customers.
+Inventory management. E-commerce businesses can automate their inventory management by using electronic tools to accelerate ordering, delivery and payment procedures.
 
 ## 翻译
-* 电子商务指依托互联网买卖商品和服务，近些年已深入人心、普及大众。
 
-* 电商优势很多：一是便捷，足不出户随时购物，全年 24 小时均可下单，不用线下跑门店。
-
-* 二是高效，快速搜素商品、一键比价、在线支付，商品直接送货上门。
-
-* 三是实惠，网店省去门店租金，售价普遍低于实体店。
-
-* 四是品类丰富，可以买到全国各地乃至全球的商品。
-
-* 电商正在彻底改变人们的购物方式，实用又省心。

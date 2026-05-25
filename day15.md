@@ -1,27 +1,25 @@
 # Importance of Communication
 
 ## 文稿
-* Communication is very important in our lives. It is the way we share ideas, feelings and information with others.
+* Communication is extremely important in any relationship. Importance of Communication has been stressed time and again. Lack of communication creates a number of problems that only increase with time.
 
-* Good communication can help us build good relationships. It can help us understand each other better. It can also help us solve problems.
+* It is often seen that the families where people talk to each other frequently are happier. They share their joys, sorrows and other emotions with each other. There is a lively atmosphere in such families.They laugh it out together and celebrate every moment whole-heartedly.Such is the importance of communication.
 
-* In the workplace, good communication is important for teamwork. It can help employees work together effectively. It can also help managers lead their teams well.
+* Compared to this, the families where all the members are busy with their own tasks are usually not as happy. The atmosphere in such families is quite dull and gloomy. They plan outings with their friends and colleagues rather than their family members.
 
-* In our daily lives, good communication can help us make friends. It can help us get along with our family members.
+* This is because they have neglected the importance of communication all along and are thus not comfortable communicating with each other. And without good communication there is no way one can enjoy. People in such families often find themselves lonely and even get into depression.
 
-* Poor communication can cause misunderstandings. It can lead to conflicts. It can also make people feel lonely.
-
-* We should learn to communicate well. We should listen to others carefully. We should speak clearly and politely.
+* Similarly, lack of communication is harmful in every situation. We must all realise the importance of communication.
 
 ## 翻译
-* 沟通在生活中至关重要，是我们和他人分享想法、情绪、信息的方式。
+* 沟通的重要性在任何关系中，沟通都极其重要。沟通的重要性再强调也不为过。随着时间推移，缺乏沟通会产生许多问题，并且问题会不断累加。
 
-* 良好沟通能维系人际关系，增进彼此理解，高效化解矛盾问题。
+* 通常而言，家庭成员如果沟通频繁，那么这家人就会生活更愉快。他们分享喜悦、悲伤和其他感情。整个家庭都会因此而生机勃勃。他们同欢笑，全心全意庆祝每一刻。由此可见，沟通如此重要。
 
-* 职场中，良好沟通利于团队协作，提升工作效率，也方便管理者统筹带领团队。
+* 相对而言，家庭成员如果么个人都忙自己的事情，家庭就没那么快乐。这个家庭的整个氛围非常沉闷和阴郁。家庭成员各自安排和他们的朋友和同事出行，而不是和其他家庭成员一起出行。
 
-* 日常生活里，善于沟通更容易交到朋友，和家人和睦相处。
+* 这是因为他们一直忽视沟通的重要性，因而沟通的时候也觉得不自在。家庭成员会觉得自己很孤独，甚至会患上抑郁症。
 
-* 沟通不畅容易产生误会、引发争执，还会让人感到孤独。
+* 同样地，每一种情况缺乏沟通都是有害的。我们必须意识到沟通的重要性。
 
-* 我们要学会好好沟通，认真倾听他人，说话清晰有礼、分寸得当。
+## 笔记

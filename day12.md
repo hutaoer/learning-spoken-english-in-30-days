@@ -1,27 +1,19 @@
 # How Technology Helps People
 
 ## 文稿
-* Technology has changed people's lives in many ways. It has made our lives easier and more convenient.
+* Nowadays, we live in an advanced world. We use many new inventions that people long ago never imagined. In the past, people could not regularly communicate with others. It took days ,weeks, or even months just to send a letter. There were no telephones. So people had to talk face to face.
 
-* Technology helps us communicate better. We can use phones, computers and the Internet to talk to people far away. We can send messages, photos and videos.
+* Nowadays,we use cell phones to call anyone anywhere in the world. And we send email to people instantly thanks to the internet.
 
-* Technology helps us work better. We can use machines to do hard work. We can use computers to store information and solve problems.
+* In the past, traveling short distances took a long time. People either walked or rode on a horse. Now ,most people own cars. They can drive long distances in short period of time. And people can even fly around the world on airplanes now.
 
-* Technology helps us travel faster. We can take planes, trains and cars to go anywhere we want.
-
-* Technology helps us learn better. We can use computers and the Internet to study. We can take online courses.
-
-* Technology is very useful. It has improved our lives a lot.
+* In the past, people often died because of poor medical treatment. Even a toothache could sometimes kill a person! Now, vaccines protect people from disease. And doctors are making more and more discoveries every day.
 
 ## 翻译
-* 科技从方方面面改变了生活，让生活更轻松、更便捷。
+* 我们如今生活在一个先进的世界里,使用着过去人们无法想象的很多新发明。过去,人们无法与他人经常联系,连寄一封信都可能要花几天、几个星期,甚至几个月的时间对方才能收到。过去也没有电话,人们只能面对面交流,如今,人们可以用手机给世界各地的人打电话。而且由于有了互联网,人们可以即时给别人发送电子邮件。
 
-* 科技拉近沟通距离，手机、电脑、网络可以和远方亲友通话，收发文字、照片和视频。
+* 过去人们只能步行或骑马,即使短途旅行也要花很长时间。而现在,大多数人都有汽车,在短时间内就能驾车去很远的地方,人们甚至还可以乘飞机飞往世界各地。
 
-* 科技提升工作效率，机器替代繁重体力劳动，电脑存储资料、处理各类问题。
+* 过去人们常因医疗条件差而丧命,有时连牙痛都能夺走一个人的生命。现在,疫苗使人们远离疾病,而且医生每天都在获取越来越多的新发现。
 
-* 科技让出行更快，飞机、火车、汽车能带我们去往任何想去的地方。
-
-* 科技助力学习，借助电脑和网络可以上网课、自主学习。
-
-* 科技用途广泛，极大改善了我们的生活品质。
+## 笔记

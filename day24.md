@@ -1,31 +1,16 @@
 # Catch a Mood
 
 ## 文稿
-* Mood is a state of mind. It can be happy, sad, angry, excited or calm. Moods can change quickly.
+* Did you know you can catch a mood? A bad mood isn't spread by a virus like the fluis, but it can be contagious. Moods sort of drift from person to person unconsciously .Slight, unintentional signals carry the mood.
 
-* Good moods can make you feel happy and energetic. They can help you work and study better. They can make you more friendly and outgoing.
+* You've probably experienced it yourself. You're around someone who's feeling down and showing it: slumped shoulders,downcast mouth,subdued voice all that sort of thing. Pretty soon you begin to feel depressed too.Of course,good moods are also catching,not just bad ones.
 
-* Bad moods can make you feel sad and tired. They can make you lose interest in things. They can make you angry and irritable.
+* Moods spread in steps. One person's facial expression or whatever is observed by another,who then unconsciously begins tomimic.(mimicked/mimicking) The person isn't even aware of the copying.
 
-* There are many things that can affect your mood. Weather, food, sleep, people and events can all change your mood.
+* Not everyone picks upmoods to the same degree. Those who're most susceptible often have strong physiological responses to what's going on around them.
 
-* You can learn to control your mood. When you are in a bad mood, you can listen to music, do exercise, talk to a friend or do something you like.
+* People don't all send moods equally well either. The best mood senders are expressive people because mood contagion can't happen without signals.
 
-* You can also choose to be happy. You can think positively. You can focus on the good things in your life.
-
-* Mood is important. Try to catch a good mood every day.
+* If they aren't there,that is,the person gives no indication of the mood they're in,nobody will pick up the mood.
 
 ## 翻译
-* 情绪是一种心理状态，有开心、难过、愤怒、兴奋、平静等，且变化很快。
-
-* 好心情让人愉悦有活力，提升工作学习效率，性格也更开朗随和。
-
-* 坏心情让人低落疲惫，对凡事提不起兴趣，容易暴躁易怒。
-
-* 情绪受很多因素影响：天气、饮食、睡眠、人际交往、生活事件都会左右心情。
-
-* 我们要学会管理情绪，心情不好时可以听音乐、运动、和朋友倾诉、做喜欢的事。
-
-* 主动选择乐观心态，正向思考，多关注生活中的美好。
-
-* 情绪影响状态，愿我们每天都能保持好心情。

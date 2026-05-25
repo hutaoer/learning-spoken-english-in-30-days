@@ -1,31 +1,17 @@
 # The American Way of Marriage
 
 ## 文稿
-* In America, marriage is a personal choice. People can choose who they want to marry. They can also choose not to marry.
+* "I do." To Americans those two words carry great meaning. They can even change your life. Especially if you say them at your own wedding. Making wedding vows is like signing a contract, Now Americans don't really think marriage is a business deal. But marriage is serious business.
 
-* Most Americans get married for love. They want to share their lives with someone they love.
+* It all begins with engagement. Traditionally, a young man asks the father of his sweetheart for permission to marry her. If the father agrees, the man later proposes to her. Often he tries to surprise her by "popping the question" in a romantic way. Sometimes the couple just decides together that the time is right to get married. The man usually gives his fiancée a diamond ring as a symbol of their engagement. They may be engaged for weeks, months or even years.
 
-* American weddings are usually simple. They can be in a church, a park or a home. The bride wears a white dress. The groom wears a suit. They exchange rings and vows.
-
-* After marriage, Americans usually live independently. They don't live with their parents. They have their own homes.
-
-* American families are usually small. They have one or two children.
-
-* Divorce is common in America. If a couple is not happy, they can get divorced.
-
-* The American way of marriage is different from the Chinese way.
+* As the big day approaches, bridal showers and bachelor's parties provide many useful gifts. Today many couples also receive counseling during engagement. This prepares them for the challenges of married life
 
 ## 翻译
-* 在美国，婚姻是个人自由选择，可以自主选择伴侣，也可以选择终身不婚。
+* 「我愿意」这句话对美国人而言具有重大意义，它甚至可以改变你的生命，特别 是当你在自己的婚礼上说出这句话时，在婚礼中所发的誓言就如同签订契约一样，美国人并不是真把婚姻当作商业交易，但是，结婚确实是件严肃的事情。
 
-* 大多数美国人因爱结婚，愿意和爱人共度一生。
+* 结婚是从订婚开始，在传统上，年轻人会请求他的女朋友的父亲允许他娶她，如果女方的父亲答应，之后方可向女方求婚。通常男方会试着以罗曼蒂克的方式「提出这个问题」以带给女方惊喜。
 
-* 美式婚礼大多简约，可以在教堂、公园或家中举办。新娘穿白婚纱，新郎穿西装，交换戒指、许下誓言。
+* 有时候双方会觉得现在结婚正是时候，于是男方通常会送女方钻戒作为互订终身的象征。他们可能订婚几个星期、几个月，甚至几年，当大喜的日子接近时，贺礼赠送会和单身汉俱乐部都会赠送许多实用的礼物。今天有许多订婚的男女在订婚期间接受咨询服务，这是为了让他们有准备接受婚姻生活的挑战。
 
-* 婚后大多独立生活，不和父母同住，拥有自己的小家。
-
-* 美国家庭普遍小型化，一般一到两个孩子。
-
-* 离婚在美国很普遍，夫妻感情不和就会选择分开。
-
-* 美式婚恋观念和中式传统婚姻有很大差异。
+## 笔记

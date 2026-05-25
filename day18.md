@@ -1,27 +1,17 @@
 # Parents and Teenagers
 
 ## 文稿
-* The relationship between parents and teenagers is often difficult. Teenagers want to be independent. They want to make their own decisions. But parents still want to protect them and control them.
+*All teens go through similar phases -- the need for independence, a separate identity, testing authority. It's part of growing up
 
-* Teenagers often think their parents don't understand them. They think their parents are too strict. They don't like to be told what to do.
+* Parents feel that it is difficult to live with teenagers. And teenagers have similar feelings about their parents, saying that it is not easy living with them.
 
-* Parents often worry about their teenagers. They worry about their studies, their friends and their safety. They want their teenagers to be safe and successful.
+* On the one hand, parents go mad over messy rooms,clothes thrown on the floor and their children's refusal to help with the housework.
 
-* There are some ways to improve the relationship. Parents should listen to their teenagers. They should respect their opinions. They should give them more freedom.
+* On the other hand, teenagers lose their patience continually when parents blame them for dropping the towel in the bathroom, not cleaning up their room or refusing to do the shopping at the supermarket.
 
-* Teenagers should understand their parents. They should communicate with them. They should tell them their feelings and problems.
+* Psychologists say that communication is the most important thing in parent-child relationships.Parents should talk to their children but at the same time they should lend an ear to what they have to say.
 
-* Parents and teenagers should work together. They can build a good relationship.
+* Parents may scold their children when they are untidy but they should also understand that their room is their own private space. Communication is a two-way process. It is only by listening to and understanding each other that problems between parents and children can be settled.
 
 ## 翻译
-* 父母与青少年的关系常常容易紧张。青少年渴望独立，想自己做决定；而父母总想保护、管束孩子。
 
-* 青少年常觉得父母不理解自己、太过严苛，反感被安排、被说教。
-
-* 父母总是为孩子操心学业、交友和人身安全，希望孩子平安成长、前程向好。
-
-* 改善关系需要双方努力：父母多倾听、尊重孩子想法，给予适当自由空间。
-
-* 青少年也要体谅父母，主动沟通，倾诉内心感受和烦恼。
-
-* 彼此换位思考、互相包容，才能维系和睦的亲子关系。

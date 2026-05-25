@@ -1,19 +1,21 @@
 # Body Language
 
 ## 文稿
-* Body language is an important part of communication. It is the way you stand, sit, walk and gesture. It is also the way you use your eyes and your face.
+* Americans feel that physical contact can be important in breaking down barriers between people. Such physical acts as hugging, shaking hands and kissing in public are seen as displays of affection.
 
-* Body language can tell you a lot about a person's feelings. For example, if a person is smiling, he is happy. If he is frowning, he is angry. If he is looking away, he is not interested. If he is crossing his arms, he is defensive.
+* In China, on the other hand, this is not common because physical contact is not the custom. Interestingly enough, most Chinese who spend some time in America come to like hugging; they learn that Americans use body language to express feelings. It is a way of saying “I like you and I care about you.”
 
-* Body language is also important in communication. When you are talking to someone, you should look at him. This shows that you are listening. You should also stand or sit straight. This shows that you are confident.
+* Shaking hands is another traditional way of greeting someone in America. Shaking hands is a more formal way of greeting than hugging. Whereas hugging shows closeness, shaking hands means that there is a little more formality in the relationship.
 
-* Body language is a useful tool. It can help you communicate better.
+* Western people usually shake hands when meeting someone for the first time, or when they see someone again after a certain amount of time has passed. In Japan, people traditionally bow as a form of greeting. Other countries have different customs, like patting someone on the back or kissing.
 
 ## 翻译
-* 肢体语言是人际交往的重要组成部分，包括站姿、坐姿、走姿、手势，还有眼神与面部表情。
+* 美国人认为身体接触对于打破人与人之间的障碍很重要。这些诸如拥抱、握手及在公众场合亲吻等身体接触都被看作是友好的表现。
 
-* 肢体语言能流露一个人的真实情绪：微笑代表开心，皱眉代表生气，眼神游离代表不感兴趣，双臂交叉代表戒备防备。
+* 然而，在中国，身体接触就不那么普遍了，因为没有这样的习俗。有趣的是，大多数在美国度过了一段时间的中国人开始喜欢拥抱，他们知道美国人通过肢体语言来表达感情。这是一种表达“我喜欢你，我在意你”的方法。
 
-* 日常沟通中肢体语言同样关键。与人交谈时正视对方，代表认真倾听；身姿端正挺拔，代表自信从容。
+* 在美国，握手是另一种传统的问候方式。握手比拥抱更加正式。拥抱表示亲密，而握手意味着两人关系中更多了一些拘谨与礼节。
 
-* 用好肢体语言，能让你的沟通更高效、更顺畅。
+* 当第一次见面或隔了一段时间未见后再次见面时，西方人通常都是握手。在日本，人们通常以鞠躬表示问候。其他国家也有不同的习俗，比如拍某人的背或亲吻。
+
+## 笔记
